@@ -58,6 +58,11 @@ public static class StringExtensions
         return Path.Join(MainFile.ModId, "images", "characters", "shadowsilent", path);
     }
 
+    public static string SpectrobinderPath(this string path)
+    {
+        return Path.Join(MainFile.ModId, "images", "characters", "spectrobinder", path);
+    }
+
     public static string PotionImagePath(this string path)
     {
         return Path.Join(MainFile.ModId, "images", "potions", path);
