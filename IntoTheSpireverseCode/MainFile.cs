@@ -9,7 +9,7 @@ using IntoTheSpireverse.IntoTheSpireverseCode.Character.ShadowSilent;
 using IntoTheSpireverse.IntoTheSpireverseCode.Character.ShadowDefect;
 #endif
 #if NECROBINDER
-using IntoTheSpireverse.IntoTheSpireverseCode.Character.ShadowNecrobinder;
+using IntoTheSpireverse.IntoTheSpireverseCode.Character.Spectrobinder;
 #endif
 using IntoTheSpireverse.IntoTheSpireverseCode.Config;
 using IntoTheSpireverse.IntoTheSpireverseCode.Metrics;
@@ -44,7 +44,7 @@ public class MainFile
             typeof(ShadowSilent),
             typeof(ShadowRegent),
 #if NECROBINDER
-            typeof(ShadowNecrobinder),
+            typeof(Spectrobinder),
 #endif
 #if DEFECT
             typeof(ShadowDefect),
