@@ -12,6 +12,7 @@
   "INTOTHESPIREVERSE-SHADOW_DEFECT.pronounPossessive": "his/hers/its",
   "INTOTHESPIREVERSE-SHADOW_DEFECT.pronounSubject": "he/she/it",
   "INTOTHESPIREVERSE-SHADOW_DEFECT.title": "The ShadowDefect",
+  "INTOTHESPIREVERSE-SHADOW_DEFECT.shortTitle": "ShadowDefect",
   "INTOTHESPIREVERSE-SHADOW_DEFECT.titleObject": "The ShadowDefect",
   "INTOTHESPIREVERSE-SHADOW_NECROBINDER.aromaPrinciple": "Lore",
   "INTOTHESPIREVERSE-SHADOW_NECROBINDER.banter.alive.endTurnPing": "Co-op hurry up end turn ping message",
@@ -26,6 +27,7 @@
   "INTOTHESPIREVERSE-SHADOW_NECROBINDER.pronounPossessive": "his/hers/its",
   "INTOTHESPIREVERSE-SHADOW_NECROBINDER.pronounSubject": "he/she/it",
   "INTOTHESPIREVERSE-SHADOW_NECROBINDER.title": "The Shadow Necrobinder",
+  "INTOTHESPIREVERSE-SHADOW_NECROBINDER.shortTitle": "Shadow Necrobinder",
   "INTOTHESPIREVERSE-SHADOW_NECROBINDER.titleObject": "The Shadow Necrobinder",
 
   "INTOTHESPIREVERSE-SHADOW_SILENT.aromaPrinciple": "Confusion is a blessing. My mind will guide the way.",
@@ -41,6 +43,7 @@
   "INTOTHESPIREVERSE-SHADOW_SILENT.pronounPossessive": "hers",
   "INTOTHESPIREVERSE-SHADOW_SILENT.pronounSubject": "she",
   "INTOTHESPIREVERSE-SHADOW_SILENT.title": "The Acolyte",
+  "INTOTHESPIREVERSE-SHADOW_SILENT.shortTitle": "Acolyte",
   "INTOTHESPIREVERSE-SHADOW_SILENT.titleObject": "The Acolyte",
 
   "INTOTHESPIREVERSE-SHADOW_IRONCLAD.aromaPrinciple": "Lore",
@@ -56,8 +59,9 @@
   "INTOTHESPIREVERSE-SHADOW_IRONCLAD.pronounPossessive": "his",
   "INTOTHESPIREVERSE-SHADOW_IRONCLAD.pronounSubject": "he",
   "INTOTHESPIREVERSE-SHADOW_IRONCLAD.title": "The Tectonic",
+  "INTOTHESPIREVERSE-SHADOW_IRONCLAD.shortTitle": "Tectonic",
   "INTOTHESPIREVERSE-SHADOW_IRONCLAD.titleObject": "The Tectonic",
- 
+
   "INTOTHESPIREVERSE-SHADOW_REGENT.aromaPrinciple": "Lore",
   "INTOTHESPIREVERSE-SHADOW_REGENT.banter.alive.endTurnPing": "I'm no waiter, and this isn't the galley.",
   "INTOTHESPIREVERSE-SHADOW_REGENT.banter.dead.endTurnPing": "...",
@@ -71,5 +75,6 @@
   "INTOTHESPIREVERSE-SHADOW_REGENT.pronounPossessive": "his",
   "INTOTHESPIREVERSE-SHADOW_REGENT.pronounSubject": "he",
   "INTOTHESPIREVERSE-SHADOW_REGENT.title": "The Captain",
+  "INTOTHESPIREVERSE-SHADOW_REGENT.shortTitle": "Captain",
   "INTOTHESPIREVERSE-SHADOW_REGENT.titleObject": "The Captain"
 }
