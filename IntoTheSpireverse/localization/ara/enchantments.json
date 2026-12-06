@@ -1,0 +1,9 @@
+﻿{
+  "INTOTHESPIREVERSE-POLISHED.title": "مصقول",
+  "INTOTHESPIREVERSE-POLISHED.description": "تكتسب هذه البطاقة [gold]احتفاظ[/gold] وتلحق [blue]{Damage}[/blue] ضررًا إضافيًا.",
+  "INTOTHESPIREVERSE-ARMORED.title": "مدرّع",
+  "INTOTHESPIREVERSE-ARMORED.description": "تكتسب هذه البطاقة [blue]{Block}[/blue] [gold]درعًا[/gold] إضافيًا وتمنحك {Amount:energyIcons()}.",
+  "INTOTHESPIREVERSE-ARMORED.extraCardText": "اكسب {Amount:energyIcons()}.",
+  "INTOTHESPIREVERSE-HOLLOW.title": "أجوف",
+  "INTOTHESPIREVERSE-HOLLOW.description": "تكتسب هذه البطاقة [gold]زائلة[/gold] و[gold]استهلاك[/gold]، وتفقد [gold]احتفاظ[/gold]."
+}

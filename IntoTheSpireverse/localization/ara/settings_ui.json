@@ -1,0 +1,22 @@
+{
+  "INTOTHESPIREVERSE-mod_title": "إلى عالَم سبايرفيرس",
+  "INTOTHESPIREVERSE-SHADOW_IRONCLAD.title": "الزلزالي",
+  "INTOTHESPIREVERSE-SHOW_STONE_HEALTH_ON_BAR.title": "إظهار صحة الحجر في الشريط",
+  "INTOTHESPIREVERSE-SHOW_STONE_HEALTH_ON_BAR.hover.desc": "يعرض صحة الحجر في شريط الصحة كشريط رمادي بعد نقاط حياتك الحالية، ويضمّها إلى نص الصحة.",
+  "INTOTHESPIREVERSE-SHADOW_REGENT.title": "القبطان",
+  "INTOTHESPIREVERSE-SHOW_CARGO_CARD_STACK.title": "إظهار معاينة بطاقات كومة الحُمولة",
+  "INTOTHESPIREVERSE-SHOW_CARGO_CARD_STACK.hover.desc": "يعرض معاينة لأول 3 بطاقات من كومة الحُمولة بالترتيب.",
+  "INTOTHESPIREVERSE-SHOW_AMMO_REMINDER.title": "إظهار تذكير الذخيرة",
+  "INTOTHESPIREVERSE-SHOW_AMMO_REMINDER.hover.desc": "يعرض عدّاد ذخيرة بجانب زر «إنهاء الدور» عندما تكون لديك ذخيرة متاحة للإنفاق.",
+  "INTOTHESPIREVERSE-DEVELOPMENT.title": "التطوير",
+  "INTOTHESPIREVERSE-SHOW_WIP_CONTENT.title": "إظهار المحتوى قيد العمل (يتطلب إعادة تشغيل)",
+  "INTOTHESPIREVERSE-SHOW_WIP_CONTENT.hover.desc": "يعرض ويستخدم المحتوى غير المكتمل الذي ما زال قيد التطوير.",
+  "INTOTHESPIREVERSE-KEYBINDS.title": "اختصارات لوحة المفاتيح",
+  "INTOTHESPIREVERSE-CAPTURE_CARGO_PILE_BINDING.title": "عرض كومة الحُمولة",
+  "INTOTHESPIREVERSE-CAPTURE_CARGO_PILE_BINDING.hover.desc": "انقر لإعادة تعيين اختصار لوحة المفاتيح الذي يفتح كومة الحُمولة.\n\nالافتراضي: Ctrl + A",
+  "INTOTHESPIREVERSE-CAPTURE_FIRE_BINDING.title": "زر أطلق النار!",
+  "INTOTHESPIREVERSE-CAPTURE_FIRE_BINDING.hover.desc": "انقر لإعادة تعيين اختصار لوحة المفاتيح الذي يشغّل زر أطلق النار!.\n\nالافتراضي: Ctrl + F",
+  "INTOTHESPIREVERSE-PRESS_A_KEY": "[اضغط مفتاحًا...]",
+  "INTOTHESPIREVERSE-UNLOCK_ALL_ALT_CHARACTERS.title": "فتح كل الشخصيات البديلة",
+  "INTOTHESPIREVERSE-UNLOCK_ALL_ALT_CHARACTERS_BUTTON.title": "افتح"
+}

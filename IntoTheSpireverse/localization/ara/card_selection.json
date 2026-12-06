@@ -1,0 +1,5 @@
+﻿{
+  "INTOTHESPIREVERSE-TO_CARGO": "اختر {Amount:plural:بطاقة واحدة|[blue]{}[/blue] بطاقات} لنقلها إلى [gold]شحنتك[/gold].",
+  "INTOTHESPIREVERSE-FROM_CARGO": "اختر {Amount:plural:بطاقة واحدة|[blue]{}[/blue] بطاقات} لنقلها من [gold]شحنتك[/gold].",
+  "INTOTHESPIREVERSE-MUDDLE_PROMPT": "اختر {Amount:plural:بطاقة واحدة|[blue]{}[/blue] بطاقات} لـ[gold]بلبلتها[/gold]."
+}
