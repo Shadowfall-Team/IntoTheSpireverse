@@ -1,0 +1,9 @@
+{
+  "CARGO_PILE.title": "كومة الشحنة",
+  "CARGO_PILE.description": "في بداية كل دور،\nتُسحب بطاقة إضافية من هنا.\nانقر لعرض بطاقات كومة شحنتك (بالترتيب).",
+  "INTOTHESPIREVERSE-LOAD_AMMO.title": "ذخيرة",
+  "INTOTHESPIREVERSE-LOAD_AMMO.description": "بمجرد تحميلها، يمكن إطلاق [gold]الذخيرة[/gold] في أي وقت، فتلحق {Damage} ضرر بآخر عدو هاجمته.",
+  "INTOTHESPIREVERSE-AMMO_BUTTON.title": "أطلق النار!",
+  "INTOTHESPIREVERSE-AMMO_BUTTON.description": "أنفق 1 [gold]ذخيرة[/gold] وألحق {Damage} ضرر بآخر عدو هاجمته.\nولا يحتسب هذا ضمن لعب البطاقات.",
+  "INTOTHESPIREVERSE-ARTIST_HOVER_TIP.title": "الرسم بواسطة {ArtistName}"
+}

@@ -1,0 +1,16 @@
+{
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.title": "لمحة إلى عالم آخر",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.INITIAL.description": "تجد نفسك أمام [green]مرآتين[/green]. في [red]إحداهما[/red] ترى نفسك تمامًا كما تتخيلها، وفي [blue]الأخرى[/blue] ترى نسخة مألوفة منك، لكنها مختلفة.",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.INITIAL.options.TAKE_CARDS.title": "راقب النسخة الأخرى",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.INITIAL.options.TAKE_CARDS.description": "اختر [blue]{TakeCardsSelect}[/blue] من [blue]{TakeCardsCount}[/blue] بطاقات من [gold]ذاتك الموازية[/gold] لتضيفها إلى مجموعتك.",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.INITIAL.options.TAKE_PARALLEL_STONE.title": "المس الزجاج",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.INITIAL.options.TAKE_PARALLEL_STONE.description": "اكسب [gold]حجر الموازاة[/gold].",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.INITIAL.options.TAKE_PARALLEL_STONE_LOSE_MAX_HP.description": "اكسب [gold]حجر الموازاة[/gold]. اخسر [red]{MaxHp}[/red] من الحد الأقصى لـ HP.",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.INITIAL.options.TAKE_PARALLEL_STONE_GAIN_MAX_HP.description": "اكسب [gold]حجر الموازاة[/gold] و[green]{MaxHp}[/green] من الحد الأقصى لـ HP.",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.INITIAL.options.UPGRADE_CARD.title": "تأمّل انعكاسك",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.INITIAL.options.UPGRADE_CARD.description": "[gold]طوّر[/gold] [blue]{Cards}[/blue] {Cards:plural:بطاقة|بطاقات}.",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.TAKE_CARDS.selectionScreenPrompt": "خذ [blue]{Amount}[/blue] بطاقات من ذاتك الموازية.",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.TOOK_CARDS.description": "تنظر إلى [blue]الزجاج[/blue]، و[green]تلمح[/green] للحظة حياة كان يمكن أن تكون لك. تشعر وكأنها تمتد إليك، لكنك تُشيح عنها. لكن ليس قبل أن تستقر بضع [blue]ذكريات[/blue] في ذهنك.",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.TOOK_PARALLEL_STONE.description": "تلمس الزجاج، فيمتلئ عقلك بذكريات حياة أخرى. في لحظة، يطابق الانعكاس الصورة التي ظننت نفسك عليها. غير أنه صار فجأة غريبًا... أهذا ما كنت عليه دائمًا؟",
+  "INTOTHESPIREVERSE-MIRROR_MIRROR.pages.UPGRADED_CARD.description": "تقترب من انعكاسك. انظر إلى نفسك، أيها [red]الوسيم الماكر[/red]. سيأتي وقت لاحق لتُعجب بنفسك. [gold]البرج[/gold] ينتظر."
+}
