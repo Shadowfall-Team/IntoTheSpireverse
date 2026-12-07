@@ -1,0 +1,130 @@
+[gd_scene load_steps=9 format=3 uid="uid://bnusp0eywqcae"]
+
+[ext_resource type="Script" uid="uid://dsfp2f41ybu2p" path="res://IntoTheSpireverseCode/Nodes/Combat/NBloodCounter.cs" id="1_44oor"]
+[ext_resource type="Shader" uid="uid://c66gb6g7tup3n" path="res://shaders/hsv.gdshader" id="2_6hihu"]
+[ext_resource type="Texture2D" uid="uid://01y4b1x4to3w" path="res://IntoTheSpireverse/images/ui/blood_icon.png" id="3_r6ihe"]
+[ext_resource type="Texture2D" uid="uid://c755j0v08itdm" path="res://images/ui/combat/energy_star_layer_2.png" id="4_dw16j"]
+[ext_resource type="Texture2D" uid="uid://bsbs3d5w5rqeg" path="res://images/ui/combat/energy_star_layer_3.png" id="5_k6a1i"]
+[ext_resource type="FontVariation" uid="uid://ciql5khgewwbm" path="res://themes/kreon_bold_glyph_space_two.tres" id="6_in8be"]
+[ext_resource type="Script" uid="uid://c2oywrx8xbqfx" path="res://addons/mega_text/MegaRichTextLabel.cs" id="7_xmid8"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_arupd"]
+shader = ExtResource("2_6hihu")
+shader_parameter/h = 1.0
+shader_parameter/s = 1.0
+shader_parameter/v = 1.0
+
+[node name="BloodCounter" type="Control"]
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = -212.0
+offset_right = 192.0
+offset_bottom = -83.9999
+grow_vertical = 0
+scale = Vector2(0.8, 0.8)
+script = ExtResource("1_44oor")
+metadata/_edit_group_ = true
+metadata/_edit_lock_ = true
+
+[node name="Icon" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_arupd")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_r6ihe")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="RotationLayers" type="Control" parent="Icon"]
+unique_name_in_owner = true
+visible = false
+use_parent_material = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Layer1" type="TextureRect" parent="Icon/RotationLayers"]
+use_parent_material = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(64, 64)
+mouse_filter = 2
+texture = ExtResource("4_dw16j")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Layer2" type="TextureRect" parent="Icon/RotationLayers"]
+use_parent_material = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(64, 64)
+mouse_filter = 2
+texture = ExtResource("5_k6a1i")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_top = 55
+
+[node name="CountLabel" type="RichTextLabel" parent="MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/default_color = Color(1, 0.964706, 0.886275, 1)
+theme_override_colors/selection_color = Color(0.6734052, 0, 0.031682402, 0.8)
+theme_override_colors/font_outline_color = Color(0.4755352, 0, 0.11348987, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.12549)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 14
+theme_override_fonts/normal_font = ExtResource("6_in8be")
+theme_override_font_sizes/normal_font_size = 36
+theme_override_font_sizes/bold_font_size = 36
+theme_override_font_sizes/bold_italics_font_size = 36
+theme_override_font_sizes/italics_font_size = 36
+theme_override_font_sizes/mono_font_size = 36
+bbcode_enabled = true
+text = "[center]0[/center]"
+scroll_active = false
+autowrap_mode = 0
+script = ExtResource("7_xmid8")
+AutoSizeEnabled = false
+theme_override_colors/default_color = Color(1, 0.964706, 0.886275, 1)
+theme_override_colors/font_outline_color = Color(0.4755352, 0, 0.11348987, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.12549)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 14
+theme_override_fonts/normal_font = ExtResource("6_in8be")
+theme_override_font_sizes/normal_font_size = 36
+theme_override_font_sizes/bold_font_size = 36
+theme_override_font_sizes/bold_italics_font_size = 36
+theme_override_font_sizes/italics_font_size = 36
+theme_override_font_sizes/mono_font_size = 36
+theme_override_colors/selection_color = Color(0.6734052, 0, 0.031682402, 0.8)
