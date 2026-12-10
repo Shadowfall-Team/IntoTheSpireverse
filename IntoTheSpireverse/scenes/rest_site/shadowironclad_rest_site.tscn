@@ -10,6 +10,7 @@ scale = Vector2(0.760006, 0.760006)
 script = ExtResource("1_qpoiy")
 
 [node name="SpineSprite" type="SpineSprite" parent="."]
+scale = Vector2(1.98, 1.98)
 skeleton_data_res = ExtResource("1_dht52")
 preview_skin = "Default"
 preview_animation = "-- Empty --"

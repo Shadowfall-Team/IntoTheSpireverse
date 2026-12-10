@@ -1,0 +1,35 @@
+restsite_tectonic.png
+size:298,816
+filter:Linear,Linear
+arm top
+bounds:2,108,102,111
+rotate:90
+bottom arm
+bounds:146,309,51,142
+cast shadow
+bounds:2,652,162,282
+rotate:90
+chest
+bounds:201,561,91,89
+head
+bounds:2,8,104,98
+highlight
+bounds:2,212,142,239
+hips
+bounds:199,258,178,97
+rotate:90
+l leg
+bounds:201,438,63,121
+r leg
+bounds:108,2,69,110
+offsets:0,0,71,110
+rotate:90
+shadow 1
+bounds:146,73,183,148
+rotate:90
+shadow 2
+bounds:2,453,197,197
+offsets:1,0,198,197
+shoulder
+bounds:220,12,64,59
+offsets:1,1,66,61

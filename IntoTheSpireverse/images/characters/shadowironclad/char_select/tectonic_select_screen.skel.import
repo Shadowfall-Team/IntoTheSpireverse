@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://cux5g0sifkcbd"
+path="res://.godot/imported/tectonic_select_screen.skel-6f34c1277afb639ad90e4f03ec19a847.spskel"
+
+[deps]
+
+source_file="res://IntoTheSpireverse/images/characters/shadowironclad/char_select/tectonic_select_screen.skel"
+dest_files=["res://.godot/imported/tectonic_select_screen.skel-6f34c1277afb639ad90e4f03ec19a847.spskel"]
+
+[params]
+

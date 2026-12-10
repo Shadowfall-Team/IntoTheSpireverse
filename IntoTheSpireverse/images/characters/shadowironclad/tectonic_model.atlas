@@ -1,0 +1,165 @@
+tectonic_model.png
+size:1794,776
+filter:Linear,Linear
+attack/bod attack
+bounds:793,445,255,329
+offsets:0,0,257,329
+attack/bottom hand attack
+bounds:1491,206,112,94
+attack/bottom lower arm attack
+bounds:688,253,190,134
+rotate:90
+death/bracer_death
+bounds:688,253,190,134
+rotate:90
+attack/bottom upper arm attack
+bounds:534,237,206,152
+rotate:90
+attack/front arm attack
+bounds:1372,33,105,150
+attack/front bracer attack
+bounds:1632,209,157,110
+attack/front hand attack
+bounds:1375,195,107,92
+attack/l foot attack
+bounds:1129,267,177,107
+rotate:90
+attack/l knee attack
+bounds:1372,606,168,118
+rotate:90
+attack/l leg attack
+bounds:379,22,213,209
+offsets:3,3,219,215
+rotate:90
+attack/l shoulder top attack
+bounds:892,64,176,188
+death/top shoulder death
+bounds:892,64,176,188
+attack/r foot attack
+bounds:778,3,248,112
+rotate:90
+attack/r knee attack
+bounds:1655,687,136,87
+death/knee_death
+bounds:1655,687,136,87
+attack/r lower leg attack
+bounds:1213,514,157,260
+offsets:3,3,161,266
+attack/r shoulder top attack
+bounds:1643,321,148,141
+death/bottom shoulder death
+bounds:1643,321,148,141
+back mask
+bounds:1633,38,92,73
+offsets:1,1,94,75
+rotate:90
+belt
+bounds:1032,9,183,53
+offsets:12,0,195,53
+bod
+bounds:1070,69,143,183
+bottom lower arm
+bounds:1431,451,88,62
+bottom upper arm
+bounds:892,3,59,84
+rotate:90
+bottom_hand
+bounds:978,4,58,52
+offsets:1,0,60,52
+rotate:90
+death/body death
+bounds:534,445,257,329
+death/hair death
+bounds:122,9,255,223
+death/hand death
+bounds:1647,464,145,91
+death/head death
+bounds:824,254,189,303
+offsets:2,3,192,308
+rotate:90
+death/lower leg_death
+bounds:1050,508,161,266
+death/open hand_death
+bounds:1269,28,101,155
+offsets:1,1,103,157
+death/upper arm_death
+bounds:590,31,186,204
+eye glow
+bounds:1204,453,53,147
+rotate:90
+hair
+bounds:1521,509,98,124
+offsets:1,0,100,124
+rotate:90
+head
+bounds:1479,7,84,100
+offsets:15,0,99,100
+l foot
+bounds:1375,386,138,63
+l hip armor top
+bounds:1375,289,114,95
+offsets:1,1,116,97
+l knee
+bounds:1353,463,76,49
+l lower leg
+bounds:1372,515,89,147
+offsets:0,1,90,148
+rotate:90
+l shoulder armor top
+bounds:1713,125,82,77
+offsets:0,1,83,79
+rotate:90
+l upper leg
+bounds:1238,283,168,135
+rotate:90
+neck
+bounds:1708,79,67,44
+pick extra
+bounds:324,237,208,537
+offsets:1,1,210,539
+r foot
+bounds:1103,446,99,60
+r hip armor top
+bounds:1484,109,103,95
+offsets:1,1,105,97
+r knee
+bounds:1565,13,94,66
+rotate:90
+r lower leg
+bounds:1521,389,120,118
+offsets:1,1,122,120
+r shoulder armor top
+bounds:1269,185,96,103
+offsets:1,1,98,105
+rotate:90
+r upper leg
+bounds:1492,609,161,165
+shadow
+bounds:1217,2,263,50
+offsets:6,1,270,52
+rotate:90
+sword blade
+bounds:2,5,118,227
+sword_handle
+bounds:2,234,320,540
+offsets:1,1,321,542
+tired_puff
+bounds:379,4,23,16
+top hand
+bounds:1050,445,61,51
+offsets:1,1,63,53
+rotate:90
+top lower arm
+bounds:1605,132,106,75
+top mask
+bounds:1655,557,128,130
+offsets:1,1,130,131
+rotate:90
+top upper arm
+bounds:1515,302,115,85
+
+tectonic_model_2.png
+size:19,49
+filter:Linear,Linear
+slash/slash_placeholder
+bounds:2,2,15,45

@@ -1,7 +1,7 @@
 [gd_resource type="SpineSkeletonDataResource" load_steps=3 format=3]
 
-[ext_resource type="SpineAtlasResource" path="res://IntoTheSpireverse/images/characters/shadowironclad/rest_site/restsite_shadowironclad.spatlas" id="1_ewals"]
-[ext_resource type="SpineSkeletonFileResource" path="res://IntoTheSpireverse/images/characters/shadowironclad/rest_site/restsite_ironclad.spskel" id="2_qgkr7"]
+[ext_resource type="SpineAtlasResource" path="res://IntoTheSpireverse/images/characters/shadowironclad/rest_site/restsite_tectonic.atlas" id="1_ewals"]
+[ext_resource type="SpineSkeletonFileResource" path="res://IntoTheSpireverse/images/characters/shadowironclad/rest_site/restsite_tectonic.skel" id="2_qgkr7"]
 
 [resource]
 atlas_res = ExtResource("1_ewals")

@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://dy2cam1v6fcbs"
+path="res://.godot/imported/characterselect_tectonic.atlas-e5bdac76b9b0d55ffc58b5f8e8f7d3a6.spatlas"
+
+[deps]
+
+source_file="res://IntoTheSpireverse/images/characters/shadowironclad/char_select/characterselect_tectonic.atlas"
+dest_files=["res://.godot/imported/characterselect_tectonic.atlas-e5bdac76b9b0d55ffc58b5f8e8f7d3a6.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

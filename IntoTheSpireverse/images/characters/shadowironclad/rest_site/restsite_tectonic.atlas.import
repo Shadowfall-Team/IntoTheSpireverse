@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://cs1x2ccmr8dlo"
+path="res://.godot/imported/restsite_tectonic.atlas-ac5ccdca296a480bfc7758000de7e35c.spatlas"
+
+[deps]
+
+source_file="res://IntoTheSpireverse/images/characters/shadowironclad/rest_site/restsite_tectonic.atlas"
+dest_files=["res://.godot/imported/restsite_tectonic.atlas-ac5ccdca296a480bfc7758000de7e35c.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"
