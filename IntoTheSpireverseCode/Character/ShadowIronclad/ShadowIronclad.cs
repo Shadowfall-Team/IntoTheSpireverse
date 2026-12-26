@@ -1,4 +1,5 @@
 ﻿using BaseLib.Abstracts;
+using BaseLib.Patches.UI;
 using Godot;
 using IntoTheSpireverse.IntoTheSpireverseCode.Character.ShadowIronclad.Cards;
 using IntoTheSpireverse.IntoTheSpireverseCode.Character.ShadowIronclad.Relics;
@@ -75,6 +76,10 @@ public class ShadowIronclad : PlaceholderCharacterModel, IAltCharacter, IParalle
     public override string CustomArmPaperTexturePath => "multiplayer_hand_ironclad_paper.png".GranitecladPath();
     public override string CustomArmScissorsTexturePath => "multiplayer_hand_ironclad_scissors.png".GranitecladPath();
     public override string CustomMapMarkerPath => "map_marker_ironclad.png".GranitecladPath();
+    public override RelicIconData CustomYummyCookie => new(
+        "ironclad/big/cookie_tectonic.png".RelicImagePath(),
+        "ironclad/cookie_tectonic.png".RelicImagePath(),
+        "ironclad/cookie_tectonic_outline.png".RelicImagePath());
 
     public override string CustomVisualPath => "res://IntoTheSpireverse/scenes/creature_visuals/shadowironclad.tscn";
     public override string CustomCharacterSelectBg => "res://IntoTheSpireverse/scenes/screens/char_select/shadowironclad.tscn";

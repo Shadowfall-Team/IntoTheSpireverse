@@ -1,0 +1,52 @@
+restsite_captain.png
+size:570,521
+filter:Linear,Linear
+body
+bounds:2,3,93,218
+bottom leg
+bounds:281,49,57,87
+offsets:1,6,58,94
+rotate:90
+chain
+bounds:558,344,30,10
+rotate:90
+eye
+bounds:558,334,10,8
+offsets:1,2,12,12
+ground shadow
+bounds:372,376,188,143
+offsets:1,0,189,143
+guys
+bounds:201,108,104,113
+offsets:1,1,106,114
+hands
+bounds:307,135,86,56
+offsets:3,1,89,58
+rotate:90
+head
+bounds:475,32,51,86
+rotate:90
+light
+bounds:372,85,184,289
+lower arm
+bounds:281,2,48,45
+offsets:0,2,48,47
+neck
+bounds:331,17,28,30
+shadow
+bounds:97,4,102,217
+shoulders
+bounds:201,11,72,28
+rotate:90
+throne
+bounds:2,223,190,296
+offsets:1,2,192,299
+throne shadow
+bounds:194,223,176,296
+offsets:1,1,178,298
+top arm
+bounds:231,2,48,104
+top leg
+bounds:370,31,52,103
+offsets:0,1,53,104
+rotate:90

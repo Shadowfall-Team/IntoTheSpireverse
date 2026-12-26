@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://npq0fyqjj5ih"]
 
-[ext_resource type="Texture2D" path="res://IntoTheSpireverse/images/characters/shadowregent/character_icon_regent.png" id="1_1ud5q"]
+[ext_resource type="Texture2D" path="res://IntoTheSpireverse/images/characters/shadowregent/captain_icon.png" id="1_1ud5q"]
 
 [node name="CaptainIcon" type="TextureRect"]
 anchors_preset = 15

@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://snsl5spcos1e"
+path="res://.godot/imported/restsite_captain.skel-2fbecbd55b11551d8b64c418a7b30d5d.spskel"
+
+[deps]
+
+source_file="res://IntoTheSpireverse/images/characters/shadowregent/rest_site/restsite_captain.skel"
+dest_files=["res://.godot/imported/restsite_captain.skel-2fbecbd55b11551d8b64c418a7b30d5d.spskel"]
+
+[params]
+

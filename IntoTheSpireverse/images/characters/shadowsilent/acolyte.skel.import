@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://byui8suxc2j4q"
+path="res://.godot/imported/acolyte.skel-7b9595ba1136d214ff8932f37e7ba998.spskel"
+
+[deps]
+
+source_file="res://IntoTheSpireverse/images/characters/shadowsilent/acolyte.skel"
+dest_files=["res://.godot/imported/acolyte.skel-7b9595ba1136d214ff8932f37e7ba998.spskel"]
+
+[params]
+

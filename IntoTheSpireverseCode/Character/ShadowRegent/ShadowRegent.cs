@@ -1,4 +1,5 @@
 ﻿using BaseLib.Abstracts;
+using BaseLib.Patches.UI;
 using Godot;
 using IntoTheSpireverse.IntoTheSpireverseCode.Character.ShadowRegent.Cards;
 using IntoTheSpireverse.IntoTheSpireverseCode.Character.ShadowRegent.Relics;
@@ -70,13 +71,17 @@ public class ShadowRegent : PlaceholderCharacterModel, IAltCharacter, IParallelS
     ];
 
     public override string CustomIconPath => "res://IntoTheSpireverse/scenes/character_icons/shadowregent_icon.tscn";
-    public override string CustomIconTexturePath => "character_icon_regent.png".ShadowRegentPath();
+    public override string CustomIconTexturePath => "captain_icon.png".ShadowRegentPath();
     public override string CustomCharacterSelectIconPath => "char_select_regent.png".ShadowRegentPath();
-    public override string CustomArmPointingTexturePath => "multiplayer_hand_regent_point.png".ShadowRegentPath();
-    public override string CustomArmRockTexturePath => "multiplayer_hand_regent_rock.png".ShadowRegentPath();
-    public override string CustomArmPaperTexturePath => "multiplayer_hand_regent_paper.png".ShadowRegentPath();
-    public override string CustomArmScissorsTexturePath => "multiplayer_hand_regent_scissors.png".ShadowRegentPath();
+    public override string CustomArmPointingTexturePath => "captain_hand_point.png".ShadowRegentPath();
+    public override string CustomArmRockTexturePath => "captain_hand_stone.png".ShadowRegentPath();
+    public override string CustomArmPaperTexturePath => "captain_hand_paper.png".ShadowRegentPath();
+    public override string CustomArmScissorsTexturePath => "captain_hand_scissors.png".ShadowRegentPath();
     public override string CustomMapMarkerPath => "map_marker_regent.png".ShadowRegentPath();
+    public override RelicIconData CustomYummyCookie => new(
+        "regent/big/cookie_captain.png".RelicImagePath(),
+        "regent/cookie_captain.png".RelicImagePath(),
+        "regent/cookie_captain_outline.png".RelicImagePath());
 
     public override string CustomVisualPath => "res://IntoTheSpireverse/scenes/creature_visuals/shadowregent.tscn";
     public override string CustomCharacterSelectBg => "res://IntoTheSpireverse/scenes/screens/char_select/shadowregent.tscn";

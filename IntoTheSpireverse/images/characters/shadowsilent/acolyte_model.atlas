@@ -1,0 +1,163 @@
+acolyte_model.png
+size:1752,190
+filter:Linear,Linear
+back arm
+bounds:677,3,35,55
+rotate:90
+back arm 1
+bounds:1694,2,31,26
+offsets:1,1,33,28
+rotate:90
+back arm 2
+bounds:206,2,19,43
+offsets:1,0,20,43
+rotate:90
+back arm cloak
+bounds:471,40,61,148
+back arm cloak back
+bounds:1013,86,20,102
+offsets:0,7,20,109
+back dagger
+bounds:986,7,67,53
+offsets:1,0,69,54
+rotate:90
+back hand
+bounds:769,45,27,24
+offsets:1,1,29,26
+rotate:90
+back hand 2
+bounds:1707,163,25,43
+offsets:1,1,27,45
+rotate:90
+belt
+bounds:251,3,60,18
+offsets:1,0,61,18
+blade_shine
+bounds:695,54,12,15
+offsets:1,1,14,17
+blade_twirls
+bounds:1131,3,32,17
+offsets:1,0,34,19
+bottom foot
+bounds:1596,143,45,28
+rotate:90
+bottom hood
+bounds:626,2,36,49
+offsets:1,1,38,51
+rotate:90
+bottom leg bottom
+bounds:364,2,24,88
+offsets:1,1,26,90
+rotate:90
+bottom leg top
+bounds:1454,124,64,56
+offsets:1,1,66,58
+rotate:90
+cape_back_attack
+bounds:795,2,70,91
+rotate:90
+cape_front_attack
+bounds:2,15,202,173
+cape_front_blocking
+bounds:623,54,70,134
+cloak back
+bounds:206,23,121,165
+death_belt
+bounds:888,3,28,69
+death_bottom leg
+bounds:491,2,133,36
+death_hair
+bounds:940,76,112,71
+rotate:90
+death_hood
+bounds:1544,128,50,60
+death_neck
+bounds:1512,126,30,62
+death_shadow
+bounds:1304,4,388,51
+offsets:1,1,390,53
+death_skirt back
+bounds:1165,5,40,15
+death_skirt fabric
+bounds:1053,101,187,87
+death_skull
+bounds:1207,6,33,15
+offsets:1,1,35,17
+death_spine sash
+bounds:1131,22,54,77
+death_top leg
+bounds:695,71,117,28
+rotate:90
+death_torso
+bounds:1041,2,88,82
+dress
+bounds:414,30,55,158
+eye
+bounds:2,2,13,11
+hair
+bounds:594,49,139,27
+rotate:90
+hair acolyte 1
+bounds:1035,86,16,102
+hair acolyte 2
+bounds:623,40,12,99
+rotate:90
+hair top
+bounds:17,8,5,61
+rotate:90
+head
+bounds:1626,144,33,44
+hood top
+bounds:1245,2,53,57
+rotate:90
+left cape
+bounds:724,40,29,43
+rotate:90
+neck bottom
+bounds:1694,35,49,23
+neck top
+bounds:734,4,59,34
+right cape
+bounds:329,28,83,160
+shadow
+bounds:1485,60,220,62
+offsets:1,1,222,64
+shiv_blur
+bounds:1245,57,238,64
+offsets:2,0,240,64
+shiv_hand
+bounds:1707,93,34,22
+offsets:1,1,36,24
+skull
+bounds:1707,117,42,44
+offsets:5,0,47,45
+slash
+bounds:725,74,114,213
+offsets:1,1,115,214
+rotate:90
+top arm
+bounds:313,4,49,17
+offsets:1,1,51,19
+top arm cloak
+bounds:1242,123,65,210
+offsets:13,0,78,210
+rotate:90
+top dagger
+bounds:1187,23,76,56
+rotate:90
+top foot
+bounds:454,2,26,35
+rotate:90
+top hand
+bounds:1707,61,30,26
+rotate:90
+top hand 2
+bounds:1722,10,23,28
+offsets:1,1,25,30
+rotate:90
+top leg
+bounds:534,41,58,147
+offsets:0,0,122,147
+torso copy
+bounds:918,4,68,66
+rotate:90

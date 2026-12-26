@@ -65,9 +65,10 @@ public sealed class StoneHealthPower : ShadowPowerModel
         decimal amount,
         ValueProp props,
         Creature? dealer,
-        CardModel? cardSource)
+        CardModel? cardSource,
+        DamagePreviewTiming timing)
     {
-        if (target == Owner)
+        if (target == Owner && timing == DamagePreviewTiming.None)
         {
             _hpBeforeHpLoss = target.CurrentHp;
             _finalUnblockedDamage = (int)amount;

@@ -1,7 +1,7 @@
 [gd_resource type="SpineSkeletonDataResource" load_steps=3 format=3]
 
-[ext_resource type="SpineAtlasResource" path="res://IntoTheSpireverse/images/characters/shadowregent/char_select/characterselect_shadowregent.spatlas" id="1_oc4br"]
-[ext_resource type="SpineSkeletonFileResource" path="res://IntoTheSpireverse/images/characters/shadowregent/char_select/characterselect_regent.spskel" id="2_nlfqv"]
+[ext_resource type="SpineAtlasResource" path="res://IntoTheSpireverse/images/characters/shadowregent/char_select/captain_character_select.atlas" id="1_oc4br"]
+[ext_resource type="SpineSkeletonFileResource" path="res://IntoTheSpireverse/images/characters/shadowregent/char_select/characterselect_captain.skel" id="2_nlfqv"]
 
 [resource]
 atlas_res = ExtResource("1_oc4br")

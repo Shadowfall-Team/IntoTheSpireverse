@@ -1,0 +1,159 @@
+captain_model.png
+size:1110,523
+filter:Linear,Linear
+anger
+bounds:195,129,27,30
+rotate:90
+belt
+bounds:777,129,37,11
+offsets:2,1,40,13
+bod
+bounds:226,6,55,59
+rotate:90
+bottm fist
+bounds:201,178,21,27
+offsets:1,1,23,29
+rotate:90
+bottom arm 1 flipped
+bounds:1074,67,33,59
+offsets:0,2,33,61
+bottom arm 1
+bounds:1074,67,33,59
+offsets:0,2,33,61
+bottom arm 2
+bounds:197,83,44,41
+offsets:0,2,49,43
+rotate:90
+bottom fingers
+bounds:287,4,24,27
+rotate:90
+bottom hand
+bounds:365,2,22,27
+offsets:5,0,27,27
+rotate:90
+bottom hand freaked
+bounds:365,61,27,39
+offsets:1,1,29,41
+bubble
+bounds:287,30,31,31
+chain
+bounds:1039,3,33,15
+crystals 1
+bounds:652,94,222,123
+rotate:90
+crystals 2
+bounds:777,3,222,123
+death flash
+bounds:402,109,207,248
+offsets:2,2,210,251
+rotate:90
+fist swish
+bounds:578,17,23,55
+rotate:90
+floating crystals 1
+bounds:2,236,245,72
+floating crystals 2
+bounds:249,63,245,72
+rotate:90
+half eye
+bounds:1091,334,11,10
+offsets:2,2,15,14
+rotate:90
+hand
+bounds:728,5,46,23
+offsets:0,1,46,25
+hand copy
+bounds:546,11,29,30
+offsets:0,1,30,31
+rotate:90
+head
+bounds:87,129,71,105
+head2
+bounds:1001,20,71,106
+inner_light
+bounds:2,157,83,77
+offsets:0,0,91,80
+l shoulder
+bounds:777,142,38,35
+offsets:1,1,40,37
+rotate:90
+leg bottom
+bounds:394,10,83,30
+offsets:0,80,84,110
+leg bottom bottom
+bounds:2,78,76,77
+offsets:1,0,77,78
+leg top
+bounds:160,158,76,39
+offsets:0,61,82,100
+rotate:90
+leg top bottom
+bounds:323,6,40,94
+light crystals
+bounds:2,10,222,51
+light floating crystals
+bounds:394,42,245,65
+mad eye
+bounds:1091,370,20,17
+rotate:90
+neck
+bounds:479,10,65,30
+offsets:1,0,66,30
+neck back
+bounds:1074,5,60,24
+rotate:90
+normal eye
+bounds:1021,2,16,16
+r shoulder
+bounds:201,201,28,33
+offsets:1,1,30,35
+red circle
+bounds:80,77,51,50
+regent death pop
+bounds:1027,392,129,80
+offsets:1,3,131,86
+rotate:90
+shadow
+bounds:1027,128,262,62
+offsets:0,1,264,64
+rotate:90
+sparkle 3
+bounds:1091,347,14,21
+offsets:0,0,15,22
+star eye
+bounds:1001,2,16,18
+offsets:1,1,18,20
+rotate:90
+throne bottom highlights
+bounds:402,318,203,413
+rotate:90
+throne shadows
+bounds:323,102,206,69
+rotate:90
+throne top
+bounds:641,12,85,80
+offsets:69,14,154,258
+throne top highlights
+bounds:817,128,208,393
+throne_bottom
+bounds:2,310,211,398
+rotate:90
+top arm 1
+bounds:777,250,38,66
+offsets:0,1,38,67
+top arm 1 flipped
+bounds:777,182,37,66
+offsets:0,1,37,67
+top arm 2
+bounds:133,84,43,62
+offsets:0,0,43,69
+rotate:90
+top arm 2 flipped
+bounds:728,30,44,62
+offsets:0,0,44,69
+top fist
+bounds:365,26,33,27
+rotate:90
+top hand 1
+bounds:160,129,33,27
+offsets:1,3,34,30

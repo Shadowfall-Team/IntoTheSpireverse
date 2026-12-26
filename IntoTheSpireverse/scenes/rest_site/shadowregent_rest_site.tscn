@@ -18,6 +18,7 @@ preview_animation = "_tracks/light_off"
 preview_frame = false
 preview_time = 0.0
 position = Vector2(7.894674, 11.842011)
+scale = Vector2(1.98, 1.98)
 
 [node name="ControlRoot" type="Control" parent="."]
 layout_mode = 3

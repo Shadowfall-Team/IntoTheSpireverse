@@ -34,7 +34,7 @@ preview_animation = "animation"
 preview_frame = false
 preview_time = 0.0
 position = Vector2(-185, -20)
-scale = Vector2(0.46, 0.46)
+scale = Vector2(0.92, 0.92)
 
 [node name="_SpineMesh2D_148096" type="SpineMesh2D" parent="SpineSprite"]
 show_behind_parent = true

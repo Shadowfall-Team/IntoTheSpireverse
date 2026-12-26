@@ -8,4 +8,4 @@ preview_skin = "Default"
 preview_animation = "relaxed_loop"
 preview_frame = false
 preview_time = 5.4
-scale = Vector2(0.6856, 0.6856)
+scale = Vector2(1.21192, 1.21192)

@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://csvtktp2n0381"
+path="res://.godot/imported/captain_model.atlas-6974770c2f969e31cb42ccedf88e5742.spatlas"
+
+[deps]
+
+source_file="res://IntoTheSpireverse/images/characters/shadowregent/captain_model.atlas"
+dest_files=["res://.godot/imported/captain_model.atlas-6974770c2f969e31cb42ccedf88e5742.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

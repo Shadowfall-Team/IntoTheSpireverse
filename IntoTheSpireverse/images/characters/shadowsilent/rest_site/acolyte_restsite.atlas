@@ -1,0 +1,50 @@
+acolyte_restsite.png
+size:422,569
+filter:Linear,Linear
+bod
+bounds:275,89,115,117
+offsets:79,148,211,267
+rotate:90
+bottom drapery
+bounds:207,294,74,111
+cast shadow
+bounds:2,407,160,283
+offsets:0,0,164,309
+rotate:90
+hair
+bounds:207,186,54,106
+head
+bounds:204,108,69,76
+offsets:29,1,99,103
+highlights
+bounds:287,282,133,285
+offsets:1,0,134,292
+hood top
+bounds:363,12,51,75
+offsets:29,1,81,103
+l arm 1
+bounds:164,88,38,135
+offsets:1,0,40,136
+l arm 2
+bounds:263,206,28,74
+offsets:0,0,28,75
+rotate:90
+l leg
+bounds:2,17,87,138
+offsets:0,3,87,141
+rotate:90
+leg draps
+bounds:307,2,54,85
+offsets:1,1,55,87
+r arm
+bounds:142,7,79,163
+offsets:2,0,81,164
+rotate:90
+r leg
+bounds:2,106,160,117
+shadow
+bounds:2,225,203,180
+offsets:7,4,211,186
+skull
+bounds:263,236,44,104
+rotate:90

@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://b5der1ck84ixn"]
 
-[ext_resource type="Texture2D" path="res://IntoTheSpireverse/images/characters/shadowsilent/character_icon_silent.png" id="1_s81sc"]
+[ext_resource type="Texture2D" path="res://IntoTheSpireverse/images/characters/shadowsilent/acolyte_icon.png" id="1_s81sc"]
 
 [node name="AcolyteIcon" type="TextureRect"]
 anchors_preset = 15

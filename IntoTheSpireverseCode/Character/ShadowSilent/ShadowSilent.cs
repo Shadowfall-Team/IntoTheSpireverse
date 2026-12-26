@@ -1,4 +1,5 @@
 ﻿using BaseLib.Abstracts;
+using BaseLib.Patches.UI;
 using Godot;
 using IntoTheSpireverse.IntoTheSpireverseCode.Character.ShadowSilent.Cards;
 using IntoTheSpireverse.IntoTheSpireverseCode.Character.ShadowSilent.Relics;
@@ -65,17 +66,21 @@ public class ShadowSilent : PlaceholderCharacterModel, IAltCharacter, IParallelS
     public override PotionPoolModel PotionPool => ModelDb.PotionPool<ShadowSilentPotionPool>();
 
 
-    public override string CustomArmPointingTexturePath => "multiplayer_hand_silent_point.png".ShadowSilentPath();
-    public override string CustomArmRockTexturePath => "multiplayer_hand_silent_rock.png".ShadowSilentPath();
-    public override string CustomArmPaperTexturePath => "multiplayer_hand_silent_paper.png".ShadowSilentPath();
-    public override string CustomArmScissorsTexturePath => "multiplayer_hand_silent_scissors.png".ShadowSilentPath();
+    public override string CustomArmPointingTexturePath => "acolyte_hand_point.png".ShadowSilentPath();
+    public override string CustomArmRockTexturePath => "acolyte_hand_stone.png".ShadowSilentPath();
+    public override string CustomArmPaperTexturePath => "acolyte_hand_paper.png".ShadowSilentPath();
+    public override string CustomArmScissorsTexturePath => "acolyte_hand_scissors.png".ShadowSilentPath();
 
 
     public override string CustomIconPath => "res://IntoTheSpireverse/scenes/character_icons/shadowsilent_icon.tscn";
-    public override string CustomIconTexturePath => "character_icon_silent.png".ShadowSilentPath();
-    public override string CustomIconOutlineTexturePath => "character_icon_silent_outline.png".ShadowSilentPath();
+    public override string CustomIconTexturePath => "acolyte_icon.png".ShadowSilentPath();
+    public override string CustomIconOutlineTexturePath => "acolyte_icon_outline.png".ShadowSilentPath();
     public override string CustomCharacterSelectIconPath => "char_select_silent.png".ShadowSilentPath();
     public override string CustomMapMarkerPath => "map_marker_silent.png".ShadowSilentPath();
+    public override RelicIconData CustomYummyCookie => new(
+        "silent/big/cookie_acolyte.png".RelicImagePath(),
+        "silent/cookie_acolyte.png".RelicImagePath(),
+        "silent/cookie_acolyte_outline.png".RelicImagePath());
 
     /*  PlaceholderCharacterModel will utilize placeholder basegame assets for most of your character assets until you
         override all the other methods that define those assets.

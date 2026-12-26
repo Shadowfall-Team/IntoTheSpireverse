@@ -254,13 +254,13 @@ preview_frame = false
 preview_time = 2.5
 unique_name_in_owner = true
 position = Vector2(2, -20)
-scale = Vector2(0.29, 0.29)
+scale = Vector2(0.75325, 0.75325)
 metadata/_edit_lock_ = true
 
 [node name="Weapons" type="SpineSlotNode" parent="Visuals"]
 slot_name = "shadow"
 show_behind_parent = true
-position = Vector2(-15.588711, -1.5248337)
+position = Vector2(-6.00165, -0.587061)
 scale = Vector2(1.0000001, 1.0000001)
 
 [node name="WeaponAnim1" type="SpineSprite" parent="Visuals/Weapons"]
@@ -270,8 +270,9 @@ preview_animation = "-- Empty --"
 preview_frame = false
 preview_time = 0.0
 show_behind_parent = true
-position = Vector2(-19.3117, -131.808)
+position = Vector2(-7.435, -50.7461)
 rotation = 0.00574124
+scale = Vector2(0.385, 0.385)
 
 [node name="WeaponAnim2" type="SpineSprite" parent="Visuals/Weapons"]
 skeleton_data_res = ExtResource("7_howi0")
@@ -280,13 +281,15 @@ preview_animation = "-- Empty --"
 preview_frame = false
 preview_time = 0.0
 show_behind_parent = true
-position = Vector2(-19.312, -131.808)
+position = Vector2(-7.43512, -50.7461)
 rotation = 0.00523599
+scale = Vector2(0.385, 0.385)
 
 [node name="Explosion" type="GPUParticles2D" parent="Visuals"]
 show_behind_parent = true
 material = ExtResource("shared_additive_mat")
-position = Vector2(-179.31035, -1203.4482)
+position = Vector2(-69.0345, -463.328)
+scale = Vector2(0.385, 0.385)
 emitting = false
 amount = 800
 texture = ExtResource("4_2hmwe")
@@ -298,13 +301,13 @@ process_material = SubResource("ParticleProcessMaterial_siu7b")
 [node name="SpineArmBone" type="SpineBoneNode" parent="Visuals"]
 bone_name = "arm_particle_attach"
 show_behind_parent = true
-position = Vector2(-60.165756, -653.1133)
+position = Vector2(-23.1638, -251.449)
 scale = Vector2(1.0000002, 1.0000001)
 
 [node name="Particles" type="GPUParticles2D" parent="Visuals/SpineArmBone"]
 material = ExtResource("shared_additive_mat")
 rotation = 0.01587
-scale = Vector2(0.977, 1)
+scale = Vector2(0.376145, 0.385)
 skew = 0.000362992
 emitting = false
 amount = 80
@@ -318,14 +321,14 @@ process_material = SubResource("ParticleProcessMaterial_t61rr")
 [node name="SpineChestBone" type="SpineBoneNode" parent="Visuals"]
 bone_name = "chest_particle_attach"
 show_behind_parent = true
-position = Vector2(45.253674, -651.9508)
+position = Vector2(17.4227, -251.001)
 scale = Vector2(1.0000001, 1.0000001)
 
 [node name="Particles" type="GPUParticles2D" parent="Visuals/SpineChestBone"]
 material = ExtResource("shared_additive_mat")
-position = Vector2(24.117, 28.6381)
+position = Vector2(9.28505, 11.0257)
 rotation = -0.0113635
-scale = Vector2(0.951848, 0.925811)
+scale = Vector2(0.366461, 0.356437)
 skew = -0.00064826
 emitting = false
 amount = 200
@@ -339,9 +342,9 @@ process_material = SubResource("ParticleProcessMaterial_m5irg")
 [node name="ParticlesBack" type="GPUParticles2D" parent="Visuals/SpineChestBone"]
 z_index = -1
 material = ExtResource("shared_additive_mat")
-position = Vector2(-12.5496, 85.3047)
+position = Vector2(-4.8316, 32.8423)
 rotation = -0.0113635
-scale = Vector2(0.951848, 0.925811)
+scale = Vector2(0.366461, 0.356437)
 skew = -0.00064826
 emitting = false
 amount = 140
@@ -355,12 +358,13 @@ process_material = SubResource("ParticleProcessMaterial_f830s")
 [node name="SpineLegBoneL" type="SpineBoneNode" parent="Visuals"]
 bone_name = "leg_particle_attach_l"
 show_behind_parent = true
-position = Vector2(212.20184, -380.61328)
+position = Vector2(81.6977, -146.536)
 scale = Vector2(1.0000002, 1.0000002)
 
 [node name="Particles" type="GPUParticles2D" parent="Visuals/SpineLegBoneL"]
 material = ExtResource("shared_additive_mat")
-position = Vector2(4.95076, -7.28658)
+position = Vector2(1.90604, -2.80533)
+scale = Vector2(0.385, 0.385)
 emitting = false
 amount = 30
 texture = ExtResource("4_2hmwe")
@@ -373,11 +377,12 @@ process_material = SubResource("ParticleProcessMaterial_7ixmg")
 [node name="SpineLegBone" type="SpineBoneNode" parent="Visuals"]
 bone_name = "leg_particle_attach"
 show_behind_parent = true
-position = Vector2(175.84502, -432.40698)
+position = Vector2(67.7003, -166.477)
 scale = Vector2(1.0000002, 1.0000002)
 
 [node name="Particles" type="GPUParticles2D" parent="Visuals/SpineLegBone"]
 material = ExtResource("shared_additive_mat")
+scale = Vector2(0.385, 0.385)
 emitting = false
 amount = 80
 texture = ExtResource("4_2hmwe")

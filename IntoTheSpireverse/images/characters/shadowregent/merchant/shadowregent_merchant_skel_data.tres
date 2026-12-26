@@ -1,7 +1,7 @@
 [gd_resource type="SpineSkeletonDataResource" load_steps=7 format=3]
 
-[ext_resource type="SpineAtlasResource" path="res://IntoTheSpireverse/images/characters/shadowregent/merchant/shadowregent_shop.spatlas" id="1_s1drc"]
-[ext_resource type="SpineSkeletonFileResource" path="res://IntoTheSpireverse/images/characters/shadowregent/merchant/regent.spskel" id="2_2c4rb"]
+[ext_resource type="SpineAtlasResource" path="res://IntoTheSpireverse/images/characters/shadowregent/captain_model.atlas" id="1_s1drc"]
+[ext_resource type="SpineSkeletonFileResource" path="res://IntoTheSpireverse/images/characters/shadowregent/captain.skel" id="2_2c4rb"]
 
 [sub_resource type="SpineAnimationMix" id="SpineAnimationMix_y55pg"]
 from = "cast"

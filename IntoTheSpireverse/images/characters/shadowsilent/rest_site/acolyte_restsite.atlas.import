@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://m73kwoflnykj"
+path="res://.godot/imported/acolyte_restsite.atlas-8391c7befa8affa6531910339e2a89af.spatlas"
+
+[deps]
+
+source_file="res://IntoTheSpireverse/images/characters/shadowsilent/rest_site/acolyte_restsite.atlas"
+dest_files=["res://.godot/imported/acolyte_restsite.atlas-8391c7befa8affa6531910339e2a89af.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

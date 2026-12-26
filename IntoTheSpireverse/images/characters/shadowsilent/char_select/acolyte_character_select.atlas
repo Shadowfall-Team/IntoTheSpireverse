@@ -1,0 +1,30 @@
+acolyte_character_select.png
+size:4035,3362
+filter:Linear,Linear
+arms
+bounds:2565,2,1138,502
+bg
+bounds:2,2159,2561,1201
+offsets:1,1,2563,1203
+cape
+bounds:2565,2224,1414,1136
+cape 2
+bounds:2565,506,1716,1069
+rotate:90
+eyes
+bounds:2472,1907,250,75
+offsets:6,8,262,90
+rotate:90
+gradient
+bounds:2,264,2561,688
+offsets:1,1,2563,825
+hair
+bounds:3636,1335,397,887
+hair 2
+bounds:2,14,704,248
+offsets:0,0,704,249
+skull
+bounds:3636,947,363,386
+offsets:1,1,365,389
+snecko
+bounds:2,954,2468,1203
