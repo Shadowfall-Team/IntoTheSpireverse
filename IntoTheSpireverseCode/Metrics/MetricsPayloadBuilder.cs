@@ -2,6 +2,7 @@
 using System.Reflection;
 using System.Text.Json;
 using HarmonyLib;
+using IntoTheSpireverse.IntoTheSpireverseCode.Compatibility;
 using MegaCrit.Sts2.Core.Debug;
 using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Map;
@@ -86,7 +87,7 @@ internal static class MetricsPayloadBuilder
         {
             Ascension = run.Ascension,
             TotalPlaytime = progress.TotalPlaytime,
-            TotalWinRate = (float)progress.Wins / progress.NumberOfRuns,
+            TotalWinRate = ProgressStateCompatibility.GetTotalWinRate(progress),
             NumReloads = run.NumReloads,
             BuildId = ReleaseInfoManager.Instance.ReleaseInfo?.Version ?? "NON-RELEASE-VERSION",
             BuildType = PlatformUtil.GetPlatformBranch().ToName(),
