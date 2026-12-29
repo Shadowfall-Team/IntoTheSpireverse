@@ -1,5 +1,6 @@
 ﻿using BaseLib.Hooks;
 using Godot;
+using IntoTheSpireverse.IntoTheSpireverseCode.Compatibility;
 using IntoTheSpireverse.IntoTheSpireverseCode.Config;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
@@ -16,7 +17,7 @@ namespace IntoTheSpireverse.IntoTheSpireverseCode.Character.ShadowIronclad.Power
 /// AfterDamageReceived never runs on a lethal hit, so ShouldDieLate counts the pool as HP before
 /// the death check.
 /// </summary>
-public sealed class StoneHealthPower : ShadowPowerModel
+public sealed class StoneHealthPower : ShadowPowerModel, IModifyHpLostAfterOstyLateCompat
 {
     private static readonly Color GreyColor = new("A8A8A8");
     private static readonly Color WhiteColor = new("FFFFFF");
@@ -60,14 +61,15 @@ public sealed class StoneHealthPower : ShadowPowerModel
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 
-    public override decimal ModifyHpLostAfterOstyLate(
+    public decimal ModifyHpLostAfterOstyLateCompat(
         Creature target,
         decimal amount,
         ValueProp props,
         Creature? dealer,
-        CardModel? cardSource)
+        CardModel? cardSource,
+        bool isPreview)
     {
-        if (target == Owner)
+        if (target == Owner && !isPreview)
         {
             _hpBeforeHpLoss = target.CurrentHp;
             _finalUnblockedDamage = (int)amount;
