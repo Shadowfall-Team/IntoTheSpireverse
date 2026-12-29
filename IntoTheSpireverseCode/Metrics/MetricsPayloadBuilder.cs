@@ -86,7 +86,7 @@ internal static class MetricsPayloadBuilder
         {
             Ascension = run.Ascension,
             TotalPlaytime = progress.TotalPlaytime,
-            TotalWinRate = (float)progress.Wins / progress.NumberOfRuns,
+            TotalWinRate = (float)progress.GetTotalNumberOfWins() / progress.GetTotalNumberOfRuns(),
             NumReloads = run.NumReloads,
             BuildId = ReleaseInfoManager.Instance.ReleaseInfo?.Version ?? "NON-RELEASE-VERSION",
             BuildType = PlatformUtil.GetPlatformBranch().ToName(),
